@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оборонна промисловість України</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="ov on" id="welcome"><div class="modal"><h2>Слава Україні! 🇺🇦</h2><p>Вітаємо на сайті про оборонну промисловість України — від заводів і КБ до сучасних дронів.</p><button onclick="closeOv('welcome')">Далі</button></div></div>
+
+<div class="ov" id="about"><div class="modal"><h2>Про розробника</h2><p><b>ПІБ:</b> Ваше ім'я Прізвище<br><b>Група:</b> ХХХ-00<br><b>Проєкт:</b> курсова робота, Комп'ютерна Академія «ШАГ»</p><button onclick="closeOv('about')">Закрити</button></div></div>
+
+<header>
+<h1>🛡️ Оборонна промисловість України</h1>
+<div><button id="theme">🌙 Ніч</button> <button class="dev" onclick="openOv('about')">Про розробника</button></div>
+</header>
+
+<main>
+<section>
+<h2>Огляд</h2>
+<p>Оборонно-промисловий комплекс України має радянську спадщину: авіабудування, ракетно-космічна галузь, бронетехніка, двигунобудування. З 2022 року галузь швидко розвивається: розширюється виробництво боєприпасів, артилерії, безпілотників наземного, повітряного та морського базування. Зараз це одна з найбільш динамічних галузей економіки країни.</p>
+</section>
+
+<section>
+<h2>Структура галузі</h2>
+<div class="tabs"><button class="on" data-t="0">Історія</button><button data-t="1">Підприємства</button><button data-t="2">Напрями</button></div>
+<div class="tab on"><p>Після 1991 року Україна успадкувала значну частину оборонних підприємств СРСР. У 2022 році державний концерн «Укроборонпром» було реорганізовано, а приватні компанії та волонтерські ініціативи отримали більшу роль.</p></div>
+<div class="tab"><p>Відомі підприємства: «Антонов» (Київ), «Південмаш» (Дніпро), КБ «Луч» (Київ), Завод імені Малишева та КБ імені Морозова (Харків), «Мотор Січ» (Запоріжжя).</p></div>
+<div class="tab"><p>Основні напрями: безпілотні системи, ракетні комплекси, артилерія, броньована техніка, авіаційні двигуни, засоби радіоелектронної боротьби, програмне забезпечення.</p></div>
+</section>
+
+<section class="gal">
+<h2>Галерея</h2>
+<img id="gimg" alt="Галерея">
+<p id="gcap"></p>
+<div class="ctl"><button id="prev">◀ Назад</button><button id="auto">⏸ Стоп</button><button id="next">Вперед ▶</button></div>
+<div class="row" id="thumbs" style="justify-content:center;margin-top:14px"></div>
+</section>
+
+<section>
+<h2>Додаткові можливості</h2>
+<div class="row" style="justify-content:space-between;align-items:center">
+<div><b>Годинник:</b><div id="clock">00:00:00</div></div>
+<div><button id="fact">🎲 Факт дня</button><p id="factTxt" style="max-width:380px">Натисніть кнопку, щоб дізнатися факт про галузь.</p></div>
+</div>
+<h3>Drag &amp; Drop: перетягніть техніку на «Склад»</h3>
+<div class="row drag" id="src"></div>
+<div class="drop" id="drop"><span>Склад</span></div>
+</section>
+</main>
+
+<button id="helpBtn">Допомога по сайту</button>
+<aside id="help">
+<div style="display:flex;justify-content:space-between"><b>🤖 Допомога по сайту</b><button onclick="helpT()">✕</button></div>
+<div id="log"><div class="bot">Привіт! Я бот-помічник. Запитайте про сайт, підприємства чи дрони.</div></div>
+<input id="msg" placeholder="Ваше запитання...">
+<div class="row" style="margin-top:6px"><button id="send">Надіслати</button><button id="kbT">⌨ Клавіатура</button></div>
+<div id="kb"></div>
+</aside>
+
+<script src="SCRIPTS/script.js"></script>
+</body>
+</html>
